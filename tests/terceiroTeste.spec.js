@@ -63,8 +63,6 @@ test('Logout - Sair do sistema', async ({ page }) => {
 
   await page.getByRole('button', { name: 'Logout' }).click();
 
-    await expect(page.getByRole('heading', { name: 'Marvin Script Runner' })).toBeVisible();
+    await expect(page.getByText('Acesse sua conta ou crie uma')).toBeVisible();
 
 });
-
-
