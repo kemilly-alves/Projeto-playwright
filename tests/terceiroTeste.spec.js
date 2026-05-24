@@ -61,7 +61,7 @@ test('Erro ao clicar em Update List', async ({ page }) => {
 // Teste clicar no Logout para sair do sistema
 test('Logout - Sair do sistema', async ({ page }) => {
 
-  await page.getByRole('button', { name: 'Logout' }).click();
+    await page.getByRole('button', { name: 'Logout' }).click();
 
     await expect(page.getByText('Acesse sua conta ou crie uma')).toBeVisible();
 
