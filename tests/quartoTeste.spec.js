@@ -69,7 +69,7 @@ test('Logout - Sair do sistema', async ({ page }) => {
 
 
 // Teste clicar no Logout para sair do sistema
-test('Logout - Sair do sistema', async ({ page }) => {
+test('Logout - Sair do sistemaaa', async ({ page }) => {
 
     await page.getByRole('button', { name: 'Logout' }).click();
 
